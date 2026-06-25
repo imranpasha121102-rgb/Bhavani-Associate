@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Bhavani Associates | Tax, GST, Compliance & Business Consultancy Services</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta
+        content="Best Auditors in Bengaluru, Auditor Firm Bengaluru, Tax Consultants, Income Tax Appeals, Food Licensing, CA CS Coaching"
+        name="keywords">
+    <meta
+        content="Bhavani Associates - Established 2003. Audit, tax consultancy, accounting, food licensing, and secretarial services in Mysuru."
+        name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap"
+      rel="stylesheet">
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<style>
+    /* ============================================
+       NR FILING INSPIRED COLOR SCHEME
+       Primary: #1a2a6c (Deep Blue)
+       Secondary: #2d6a4f (Teal Green)
+       Accent: #f4a261 (Warm Orange)
+       Light: #f8f9fa
+    ============================================ */
+
+    /* TOPBAR */
+    .topbar {
+        background: #1a2a6c;
+        padding: 10px 0;
+    }
+
+    .social-icons {
+        gap: 12px;
+    }
+
+    .social-icons a {
+        width: 36px;
+        height: 36px;
+        background: rgba(255,255,255,0.15);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-size: 14px;
+        transition: 0.3s;
+        text-decoration: none;
+    }
+
+    .social-icons a:hover {
+        background: #2d6a4f;
+        color: #fff;
+        transform: translateY(-2px);
+    }
+
+    .top-contact {
+        color: #fff;
+        font-weight: 500;
+        font-size: 16px;
+    }
+
+    .top-contact span {
+        margin-left: 10px;
+        color: #f4a261;
+        font-weight: 700;
+    }
+
+    @media (max-width:768px) {
+        .top-contact {
+            font-size: 13px;
+            text-align: center;
+        }
+    }
+
+    /* NAVBAR */
+    .custom-navbar {
+        background: #fff;
+        padding-top: 12px;
+        padding-bottom: 12px;
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    .logo-img {
+        height: 60px;
+    }
+
+    @media(max-width:768px) {
+        .logo-img {
+            height: 45px;
+        }
+        .navbar-brand p {
+            font-size: 12px;
+        }
+    }
+
+    .navbar-nav {
+        gap: 16px;
+    }
+
+    .navbar-nav .nav-link {
+        color: #1a2a6c;
+        font-size: 14px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        font-family: 'Montserrat', sans-serif;
+        position: relative;
+        padding: 8px 0;
+    }
+
+    .navbar-nav .nav-link.active,
+    .navbar-nav .nav-link:hover {
+        color: #2d6a4f;
+    }
+
+    .navbar-nav .nav-link.active::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        bottom: -4px;
+        width: 100%;
+        height: 3px;
+        background: #2d6a4f;
+        border-radius: 2px;
+    }
+
+    /* NAVBAR TOGGLER */
+    .navbar-toggler {
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+    .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='%231a2a6c' stroke-width='2.5' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+    }
+
+    @media(max-width:768px) {
+        .navbar-collapse {
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+        }
+        .navbar-nav {
+            gap: 8px;
+            text-align: center;
+        }
+        .navbar-nav .nav-link {
+            font-size: 14px;
+            padding: 10px 0;
+        }
+    }
+
+    /* TRANSLATOR */
+    .translator {
+        margin-left: 20px;
+        display: flex;
+        align-items: center;
+    }
+
+    @media(max-width:768px) {
+        .translator {
+            margin-left: 0;
+            justify-content: center;
+            margin-top: 10px;
+            width: 100%;
+        }
+        #google_translate_element {
+            margin-left: 0;
+        }
+    }
+
+    .goog-te-gadget {
+        font-size: 0 !important;
+        color: #1a2a6c !important;
+    }
+
+    .goog-te-gadget select {
+        padding: 6px 12px;
+        border-radius: 8px;
+        border: 1px solid rgba(26, 42, 108, 0.2);
+        font-size: 14px;
+        color: #1a2a6c;
+        background: #fff;
+    }
+
+    #google_translate_element {
+        margin-left: 20px;
+        min-width: 120px;
+    }
+
+    /* ============================================
+       CONTACT HERO - SAME AS ABOUT PAGE TYPING
+    ============================================ */
+    .about-hero {
+        position: relative;
+        background: linear-gradient(135deg, rgba(26,42,108,0.85) 0%, rgba(45,106,79,0.75) 100%),
+                    url('img/ban1.jpg');
+        background-size: cover;
+        background-position: center;
+        min-height: 500px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .about-hero::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -20%;
+        width: 500px;
+        height: 500px;
+        background: rgba(244, 162, 97, 0.06);
+        border-radius: 50%;
+    }
+
+    .about-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .about-hero .container {
+        position: relative;
+        z-index: 2;
+    }
+
+    .about-title {
+        color: #fff;
+        font-size: 55px;
+        font-weight: 700;
+    }
+
+    @media(max-width:768px) {
+        .about-hero {
+            min-height: 350px;
+        }
+        .about-title {
+            font-size: 32px;
+        }
+        .about-subtitle {
+            font-size: 16px;
+        }
+    }
+
+    .about-subtitle {
+        color: rgba(255,255,255,0.85);
+        font-size: 20px;
+    }
+
+    .breadcrumb {
+        background: transparent;
+        padding: 0;
+        justify-content: center;
+    }
+
+    .breadcrumb-item a {
+        color: rgba(255,255,255,0.7);
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .breadcrumb-item a:hover {
+        color: #f4a261;
+    }
+
+    .breadcrumb-item.active {
+        color: #f4a261;
+    }
+
+    .breadcrumb-item + .breadcrumb-item::before {
+        color: rgba(255,255,255,0.4);
+        content: "›";
+    }
+
+    .typing-text {
+        display: inline-block;
+        overflow: hidden;
+        white-space: nowrap;
+        border-right: 3px solid #f4a261;
+        width: 0;
+        animation: typing 4s steps(30, end) forwards, blink 0.8s infinite;
+    }
+
+    @keyframes typing {
+        from { width: 0; }
+        to { width: 100%; }
+    }
+
+    @keyframes blink {
+        50% { border-color: transparent; }
+    }
+
+    /* CONTACT FORM */
+    .contact-form-box {
+        background: #fff;
+        border-radius: 16px;
+        padding: 40px;
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.06);
+        border: 1px solid rgba(26, 42, 108, 0.06);
+    }
+
+    .contact-form-box h3 {
+        color: #1a2a6c;
+        font-weight: 700;
+    }
+
+    .form-floating label {
+        color: #666;
+    }
+
+    .form-control {
+        border-radius: 10px;
+        border: 1px solid rgba(26, 42, 108, 0.15);
+        padding: 12px 16px;
+        transition: 0.3s;
+    }
+
+    .form-control:focus {
+        border-color: #2d6a4f;
+        box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.15);
+    }
+
+    .contact-btn {
+        background: #2d6a4f;
+        color: #fff;
+        padding: 14px 40px;
+        border: none;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 16px;
+        transition: 0.3s;
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    .contact-btn:hover {
+        background: #1a2a6c;
+        color: #fff;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(26,42,108,0.25);
+    }
+
+    /* MAP */
+    .map-container {
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.06);
+    }
+
+    /* BACK TO TOP */
+    .back-to-top {
+        background: #2d6a4f !important;
+        border-color: #2d6a4f !important;
+    }
+
+    .back-to-top:hover {
+        background: #1a2a6c !important;
+        border-color: #1a2a6c !important;
+    }
+
+    /* SPINNER */
+    .spinner-border {
+        color: #2d6a4f !important;
+    }
+
+    /* NASSCOM STYLE FONT */
+    body {
+        font-family: 'Source Sans 3', sans-serif;
+        color: #333;
+        line-height: 1.8;
+        overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, h5, h6,
+    .hero-title, .nav-link {
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    p {
+        font-size: 17px;
+        line-height: 1.9;
+        color: #ffffff;
+    }
+
+    /* General Responsive */
+    html, body {
+        overflow-x: hidden;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .container, .container-fluid {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    h1 {
+        font-size: clamp(28px, 5vw, 60px);
+    }
+
+    h2 {
+        font-size: clamp(24px, 4vw, 45px);
+    }
+
+    @media (max-width: 768px) {
+        .contact-form-box {
+            padding: 20px;
+        }
+        .contact-btn {
+            width: 100%;
+            padding: 12px;
+        }
+    }
+
+    /* Footer Links */
+    .footer .btn-link {
+        color: rgba(255,255,255,0.7);
+        text-decoration: none;
+        padding: 4px 0;
+        transition: 0.3s;
+    }
+    .footer .btn-link:hover {
+        color: #f4a261;
+        padding-left: 8px;
+    }
+
+    /* ============================================
+   DROPDOWN MENU - NASSCOM STYLE
+============================================ */
+.navbar-nav {
+    gap: 16px;
+    position: relative;
+}
+
+.navbar-nav .nav-link {
+    color: #1a2a6c;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-family: 'Montserrat', sans-serif;
+    position: relative;
+    padding: 8px 0;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+    color: #2d6a4f;
+}
+
+.navbar-nav .nav-link.active::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 3px;
+    background: #2d6a4f;
+    border-radius: 2px;
+}
+
+/* Dropdown Container */
+.nav-item-dropdown {
+    position: relative;
+}
+
+.nav-item-dropdown .nav-link {
+    cursor: pointer;
+}
+
+.nav-item-dropdown .nav-link i {
+    font-size: 11px;
+    margin-left: 5px;
+    transition: 0.3s;
+}
+
+.nav-item-dropdown:hover .nav-link i {
+    transform: rotate(180deg);
+}
+
+/* Dropdown Menu */
+.dropdown-menu-custom {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px);
+    background: #fff;
+    min-width: 240px;
+    padding: 12px 0;
+    border-radius: 12px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.12);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    z-index: 1050;
+}
+
+.nav-item-dropdown:hover .dropdown-menu-custom {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateX(-50%) translateY(0);
+}
+
+.dropdown-menu-custom::before {
+    content: '';
+    position: absolute;
+    top: -6px;
+    left: 50%;
+    transform: translateX(-50%) rotate(45deg);
+    width: 12px;
+    height: 12px;
+    background: #fff;
+    border-top: 1px solid rgba(0, 0, 0, 0.04);
+    border-left: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.dropdown-menu-custom .dropdown-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.3s;
+    font-family: 'Source Sans 3', sans-serif;
+    border-left: 3px solid transparent;
+    gap: 10px;
+}
+
+.dropdown-menu-custom .dropdown-item i {
+    font-size: 16px;
+    color: #1a2a6c;
+    width: 22px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.dropdown-menu-custom .dropdown-item:hover {
+    background: rgba(26, 42, 108, 0.04);
+    border-left-color: #2d6a4f;
+    color: #1a2a6c;
+    padding-left: 24px;
+}
+
+.dropdown-menu-custom .dropdown-item:hover i {
+    color: #2d6a4f;
+}
+
+.dropdown-menu-custom .dropdown-divider {
+    height: 1px;
+    background: rgba(0, 0, 0, 0.06);
+    margin: 6px 15px;
+}
+
+/* Responsive Dropdown - Mobile */
+@media(max-width:768px) {
+    .nav-item-dropdown {
+        position: static;
+    }
+    
+    .dropdown-menu-custom {
+        position: static;
+        transform: none;
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        box-shadow: none;
+        border: none;
+        background: transparent;
+        padding: 0;
+        margin-top: 5px;
+        display: none;
+        min-width: 100%;
+    }
+    
+    .nav-item-dropdown:hover .dropdown-menu-custom {
+        transform: none;
+    }
+    
+    .nav-item-dropdown.active-mobile .dropdown-menu-custom {
+        display: block;
+    }
+    
+    .dropdown-menu-custom::before {
+        display: none;
+    }
+    
+    .dropdown-menu-custom .dropdown-item {
+        padding: 8px 15px 8px 30px;
+        font-size: 13px;
+        border-left: none;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+    }
+    
+    .dropdown-menu-custom .dropdown-item:hover {
+        background: rgba(26, 42, 108, 0.04);
+        padding-left: 30px;
+        border-left: none;
+    }
+    
+    .dropdown-menu-custom .dropdown-divider {
+        margin: 4px 0;
+    }
+    
+    .nav-item-dropdown .nav-link i {
+        font-size: 12px;
+    }
+}
+
+/* For tablet */
+@media(min-width:769px) and (max-width:991px) {
+    .dropdown-menu-custom {
+        min-width: 200px;
+        left: 0;
+        transform: translateX(0) translateY(10px);
+    }
+    
+    .nav-item-dropdown:hover .dropdown-menu-custom {
+        transform: translateX(0) translateY(0);
+    }
+    
+    .dropdown-menu-custom::before {
+        left: 20%;
+    }
+}
+</style>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid topbar px-5 d-none d-lg-block">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <div class="d-flex social-icons">
+                    <a href="https://www.facebook.com/search/top?q=kriya%20accounting%20services"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://x.com/Kriya261"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/kriyaaccounting261/"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-end">
+                <div class="top-contact">
+                    <i class="fa fa-phone-alt"></i>
+                    We Are Happy To Serve Our Clients.
+                    <span>+91-9845120429</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar Start -->
+<nav class="navbar navbar-expand-lg custom-navbar sticky-top px-lg-5">
+    <a href="index.html" class="navbar-brand">
+        <img src="img/logo.png" alt="Logo" class="logo-img"> <br>
+        <!-- <p><b style="color: #1a2a6c; font-size: 14px;">Accounting Services</b></p> -->
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarCollapse">
+        <div class="navbar-nav ms-auto align-items-lg-center">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">Who We Are</a>
+            
+            <!-- Dropdown for Services -->
+            <div class="nav-item-dropdown">
+                <a href="service.html" class="nav-link">
+                    What We Do <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="dropdown-menu-custom">
+                    <a href="service-tax.html" class="dropdown-item">
+                        <i class="fas fa-file-invoice-dollar"></i> Income Tax Consultancy
+                    </a>
+                    <a href="service-etender.html" class="dropdown-item">
+                        <i class="fas fa-gavel"></i> E-Tender Services
+                    </a>
+                    <a href="service-gst.html" class="dropdown-item">
+                        <i class="fas fa-receipt"></i> GST Services
+                    </a>
+                    <a href="service-account.html" class="dropdown-item">
+                        <i class="fas fa-calculator"></i> Accounting Services
+                    </a>
+                    <a href="service-80g.html" class="dropdown-item">
+                        <i class="fas fa-briefcase"></i> Business Consultancy
+                    </a>
+                    <div class="dropdown-divider"></div>
+                    <a href="service-dsc.html" class="dropdown-item">
+                        <i class="fas fa-signature"></i> Digital Signature
+                    </a>
+                    <a href="service-income-tax.html" class="dropdown-item">
+                        <i class="fas fa-building"></i> MCA Compliance
+                    </a>
+                    <a href="service-gst-registration.html" class="dropdown-item">
+                        <i class="fas fa-city"></i> Company Registration
+                    </a>
+                    <a href="service-pf-esi.html" class="dropdown-item">
+                        <i class="fas fa-globe"></i> IEC Registration
+                    </a>
+                    <div class="dropdown-divider"></div>
+                    <a href="service-gst-return.html" class="dropdown-item">
+                        <i class="fas fa-users"></i> PF & ESI Services
+                    </a>
+                    <a href="service-composition-return.html" class="dropdown-item">
+                        <i class="fas fa-chart-line"></i> Tax Planning / Advisory
+                    </a>
+                    <a href="service-tds-return.html" class="dropdown-item">
+                        <i class="fas fa-money-check-alt"></i> Payroll Management
+                    </a>
+                </div>
+            </div>
+            
+            <a href="disclimer.html" class="nav-link">Downloads</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <div class="translator">
+                <div id="google_translate_element"></div>
+            </div>
+        </div>
+    </div>
+</nav>
+<!-- Navbar End -->
+
+    <!-- Page Header Start -->
+    <!-- About Hero Start (Same as About Page) -->
+    <div class="about-hero">
+        <div class="about-overlay"></div>
+        <div class="container">
+            <div class="row align-items-center justify-content-center text-center">
+                <div class="col-lg-8">
+                    <h1 class="about-title wow fadeInUp">
+                        <span class="typing-text">Contact Us</span>
+                    </h1>
+                    <p class="about-subtitle wow fadeInUp" data-wow-delay="0.2s" style="font-style: italic; text-align: center;">
+                        Trusted Audit, Tax & Business Consultancy Services Since 2003
+                    </p>
+                    <nav aria-label="breadcrumb" class="wow fadeInUp" data-wow-delay="0.3s">
+                        <ol class="breadcrumb justify-content-center">
+                            <li class="breadcrumb-item">
+                                <a href="index.html">Home</a>
+                            </li>
+                            <li class="breadcrumb-item active">
+                                Contact
+                            </li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About Hero End -->
+
+    <!-- Contact Form Section Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-12 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="contact-form-box">
+                        <h3 class="mb-4">Send Us a Message</h3>
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="name" placeholder="Your Name">
+                                        <label for="name">Your Name</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="email" class="form-control" id="email" placeholder="Your Email">
+                                        <label for="email">Your Email</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="subject" placeholder="Subject">
+                                        <label for="subject">Subject</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <textarea class="form-control" placeholder="Leave a message here" id="message"
+                                            style="height: 150px"></textarea>
+                                        <label for="message">Your Message</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button class="contact-btn" type="submit">Send Message</button>
+                                </div>
+                            </div>
+                        </form>
+
+                        <!-- Map Start - Shows only Bhavani Associates location -->
+                        <div class="container-fluid px-0 mt-5">
+                            <div class="map-container">
+                                <iframe 
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3894.234567!2d76.617548!3d12.299124!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baf6597b9b9b9b9%3A0x1234567890abcdef!2sBhavani%20Associates!5e0!3m2!1sen!2sin!4v1234567890" 
+                                    width="100%" 
+                                    height="450" 
+                                    style="border:0;"
+                                    allowfullscreen="" 
+                                    loading="lazy">
+                                </iframe>
+                            </div>
+                        </div>
+                        <!-- Map End -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Contact Form Section End -->
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-light footer mt-5 py-5 wow fadeIn">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-4">Our Office</h4>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Mysuru, Karnataka</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+91-9845120429</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>info@bhavaniassociates.com</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-4">About Bhavani Associates</h4>
+                    <p>Established in 2003. A professional service enterprise offering audit, tax consultancy, accounting services, and business process management.</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-4">Quick Links</h4>
+                    <a class="btn btn-link" href="index.html">Home</a>
+                    <a class="btn btn-link" href="about.html">About</a>
+                    <a class="btn btn-link" href="service.html">Services</a>
+                    <a class="btn btn-link" href="contact.html">Contact</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-4">Working Hours</h4>
+                    <p>Monday - Friday: 10:00 AM - 4:00 PM</p>
+                    <p>Saturday - Sunday: Closed</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid copyright py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">&copy; <a class="border-bottom"
+                        href="#">Bhavani Associates</a>, All Right Reserved.</div>
+                <div class="col-md-6 text-center text-md-end">Developed By <a class="border-bottom"
+                        href="https://www.vssitcompany.com/">VSS</a></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i
+            class="bi bi-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+    <script>
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'en,hi'
+            }, 'google_translate_element');
+        }
+    </script>
+
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <script>
+// Mobile Dropdown Toggle
+document.addEventListener('DOMContentLoaded', function() {
+    var dropdowns = document.querySelectorAll('.nav-item-dropdown');
+    
+    dropdowns.forEach(function(dropdown) {
+        var link = dropdown.querySelector('.nav-link');
+        
+        link.addEventListener('click', function(e) {
+            if (window.innerWidth <= 768) {
+                e.preventDefault();
+                dropdown.classList.toggle('active-mobile');
+            }
+        });
+    });
+    
+    // Close dropdown when clicking outside
+    document.addEventListener('click', function(e) {
+        if (window.innerWidth <= 768) {
+            dropdowns.forEach(function(dropdown) {
+                if (!dropdown.contains(e.target)) {
+                    dropdown.classList.remove('active-mobile');
+                }
+            });
+        }
+    });
+});
+</script>
+</body>
+
+</html>

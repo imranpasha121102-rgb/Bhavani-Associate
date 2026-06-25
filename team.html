@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Team | K-Tech Services - Best Auditors in Bengaluru</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Best Auditors in Bengaluru, Auditor Firm Bengaluru, Tax Consultants" name="keywords">
+    <meta
+        content="K-Tech Services - Established 1991. Audit, tax consultancy, accounting, and secretarial services in Bengaluru."
+        name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Open+Sans:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<style>
+    /* TOPBAR */
+
+    .topbar {
+        background: #ff9800;
+        padding: 12px 0;
+    }
+
+    .social-icons {
+        gap: 12px;
+    }
+
+    .social-icons a {
+        width: 38px;
+        height: 38px;
+        background: #fff;
+        border-radius: 50%;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        color: #0b3ea8;
+        font-size: 15px;
+
+        transition: 0.3s;
+        text-decoration: none;
+    }
+
+    .social-icons a:hover {
+        background: #0b3ea8;
+        color: #fff;
+    }
+
+    .top-contact {
+        color: #0b3ea8;
+        font-weight: 600;
+        font-size: 18px;
+    }
+
+    .top-contact span {
+        margin-left: 10px;
+        color: #000;
+        font-weight: 700;
+    }
+
+    /* NAVBAR */
+
+    .custom-navbar {
+        background: #fff;
+        padding-top: 15px;
+        padding-bottom: 15px;
+
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .logo-img {
+        height: 65px;
+    }
+
+    .navbar-nav {
+        gap: 20px;
+    }
+
+    .navbar-nav .nav-link {
+        color: #ff9800;
+        font-size: 22px;
+        font-weight: 700;
+        position: relative;
+    }
+
+    .navbar-nav .nav-link.active,
+    .navbar-nav .nav-link:hover {
+        color: #0b3ea8;
+    }
+
+    .navbar-nav .nav-link.active::after {
+        content: '';
+
+        position: absolute;
+
+        left: 0;
+        bottom: -8px;
+
+        width: 100%;
+        height: 3px;
+
+        background: #0b3ea8;
+    }
+
+    /* FOOTER */
+
+    .footer-section {
+        background:
+            linear-gradient(rgba(0, 0, 0, 0.92), rgba(0, 0, 0, 0.92)),
+            url('../img/footer-bg.jpg');
+
+        background-position: center;
+        background-size: cover;
+    }
+
+    /* TEAM HERO */
+
+.team-hero{
+    position: relative;
+
+    background:
+    url('img/about-banner.png');
+
+    background-size: cover;
+    background-position: center;
+
+    padding: 180px 0 120px;
+
+    overflow: hidden;
+}
+
+.team-overlay{
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(5,15,45,0.75);
+
+    top: 0;
+    left: 0;
+}
+
+.team-hero .container{
+    position: relative;
+    z-index: 2;
+}
+
+.team-title{
+    color: #fff;
+    font-size: 68px;
+    font-weight: 800;
+}
+
+.team-subtitle{
+    color: #ddd;
+    font-size: 22px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.breadcrumb-item a{
+    color: #ff9800;
+    text-decoration: none;
+}
+
+.breadcrumb-item.active{
+    color: #fff;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .team-title{
+        font-size: 42px;
+    }
+
+    .team-subtitle{
+        font-size: 18px;
+    }
+
+    .team-hero{
+        padding: 140px 0 90px;
+    }
+}
+     html,
+body {
+    overflow-x: hidden;
+}
+   .navbar-toggler {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='black' stroke-width='2.5' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.translator {
+    margin-left: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.goog-te-gadget {
+    font-size: 0 !important;
+}
+
+.goog-te-gadget select {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#google_translate_element {
+    margin-left: 20px;
+    min-width: 120px;
+}
+
+.goog-te-gadget {
+    color: black !important;
+}
+
+/* =========================
+   MOBILE RESPONSIVE FIXES
+========================= */
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Containers */
+.container,
+.container-fluid {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* Text Responsive */
+h1 {
+    font-size: clamp(28px, 5vw, 60px);
+}
+
+h2 {
+    font-size: clamp(24px, 4vw, 45px);
+}
+
+p {
+    font-size: clamp(14px, 2vw, 18px);
+}
+
+/* Buttons */
+.btn,
+.hero-btn,
+.service-btn {
+    width: auto;
+    max-width: 100%;
+}
+
+/* Navbar */
+.navbar-nav {
+    text-align: center;
+}
+
+/* Google Translator */
+#google_translate_element {
+    margin: 10px auto;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .navbar-brand p {
+        font-size: 12px;
+    }
+
+    .navbar-nav .nav-link {
+        font-size: 16px;
+        padding: 10px 0;
+    }
+
+    .hero-title,
+    .services-title,
+    .about-title,
+    .career-title {
+        font-size: 32px !important;
+        line-height: 1.3;
+    }
+
+    .hero-text,
+    .services-subtitle,
+    .about-subtitle,
+    .career-subtitle {
+        font-size: 15px;
+    }
+
+    .hero-img {
+        height: 60vh;
+    }
+
+    .service-box {
+        margin-bottom: 20px;
+    }
+
+    .service-content h4 {
+        font-size: 14px;
+    }
+
+    .top-contact {
+        font-size: 13px;
+        text-align: center;
+    }
+
+    .logo-img {
+        height: 45px;
+    }
+
+    .translator {
+        margin-left: 0;
+        justify-content: center;
+        margin-top: 10px;
+    }
+}
+
+@media(max-width:768px){
+
+    .navbar-collapse{
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    .navbar-nav{
+        gap: 10px;
+        text-align: center;
+    }
+
+    .navbar-nav .nav-link{
+        font-size: 16px;
+        padding: 10px 0;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .translator{
+        margin-left: 0;
+        justify-content: center;
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    #google_translate_element{
+        margin-left: 0;
+    }
+
+}
+</style>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+    <!-- Topbar Start -->
+    <div class="container-fluid topbar px-5 d-none d-lg-block">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+                <div class="d-flex social-icons">
+                    <a href="https://www.facebook.com/search/top?q=kriya%20accounting%20services"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://x.com/Kriya261"><i class="fab fa-twitter"></i></a>
+                    <!-- <a href="#"><i class="fab fa-linkedin-in"></i></a> -->
+                    <a href="https://www.instagram.com/kriyaaccounting261/"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-6 text-end">
+                <div class="top-contact">
+                    <i class="fa fa-phone-alt"></i>
+                    We Are Happy To Serve Our Clients.
+                    <span>+91-9449726231</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg custom-navbar sticky-top px-lg-5">
+        <a href="index.html" class="navbar-brand">
+            <img src="img/kriya-logo.jpeg" alt="Logo" class="logo-img"> <br><p><b style="color: #0e3c1d;">Accounting Services</b></p>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto align-items-lg-center">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="service.html" class="nav-link">Services</a>
+    <a href="team.html" class="nav-link active">Team</a>
+    <a href="career.html" class="nav-link">Career</a>
+    <a href="disclimer.html" class="nav-link">Disclaimer</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+
+    <div class="translator">
+        <div id="google_translate_element"></div>
+    </div>
+</div>
+        </div>
+    </nav>
+
+
+    <!-- Page Header Start -->
+    <!-- Team Hero Start -->
+<div class="team-hero">
+
+    <div class="team-overlay"></div>
+
+    <div class="container">
+
+        <div class="row align-items-center justify-content-center text-center">
+
+            <div class="col-lg-8">
+
+                <h1 class="team-title wow fadeInUp">
+                    Team of K-Tech Services
+                </h1>
+
+                <p class="team-subtitle wow fadeInUp" data-wow-delay="0.2s" style="text-align: center;">
+                    Trusted Audit, Tax & Compliance Experts Since 1991
+                </p>
+
+                <nav aria-label="breadcrumb" class="wow fadeInUp" data-wow-delay="0.3s">
+
+                    <ol class="breadcrumb justify-content-center">
+
+                        <li class="breadcrumb-item">
+                            <a href="index.html">Home</a>
+                        </li>
+
+                        <li class="breadcrumb-item active">
+                            Team
+                        </li>
+
+                    </ol>
+
+                </nav>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- Team Hero End -->
+    <!-- Page Header End -->
+
+
+   
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-light footer mt-5 py-5 wow fadeIn">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-4">Our Office</h4>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Bengaluru |  Mysuru </p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+91-9449726231</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>info@ktechservices.com</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-4">ABOUT K-Tech SERVICES</h4>
+                    <p>Established in 1991. Audit firm rendering comprehensive professional services.</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-4">QUICK LINKS</h4><a class="btn btn-link" href="index.html">Home</a><a
+                        class="btn btn-link" href="about.html">About</a><a class="btn btn-link"
+                        href="service.html">Services</a><a class="btn btn-link" href="contact.html">Contact</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-4">Working Hours</h4>
+                     <p>Monday - Friday: 10:00 AM - 4:00 PM</p>
+                    <p> Saturday-Sunday: Closed</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid copyright py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">&copy; <a class="border-bottom"
+                        href="#">K-Tech Services</a>, All Right Reserved.</div>
+                <div class="col-md-6 text-center text-md-end">Developed By <a class="border-bottom"
+                        href="https://www.vssitcompany.com/">VSS</a></div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i
+            class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+    <!-- Testimonial Carousel Init -->
+    <script>
+        $(document).ready(function () {
+            $(".testimonial-carousel").owlCarousel({
+                loop: true,
+                margin: 30,
+                nav: true,
+                dots: false,
+                autoplay: true,
+                autoplayTimeout: 5000,
+                responsive: {
+                    0: { items: 1 },
+                    768: { items: 2 },
+                    992: { items: 3 }
+                }
+            });
+        });
+    </script>
+
+    <script>
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,hi'
+    }, 'google_translate_element');
+}
+</script>
+
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+
+</html>
